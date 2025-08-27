@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;margin-top: 0;">
+        <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Class-27-Project-Template.git" target="_blank" class="">Click To Get Images</a>
+    </p> -->
+    <div class="container">
+
+        <h1>Transport Ticket Booking System</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+            In this project you will build a simple Transport Ticket Booking System using abstraction. The project will define a common rule for booking tickets, while different types of transport (train, bus, flight) will decide their own way of booking.
+
+<br><b><u>Here are the steps you need to follow:</u></b>
+
+        </p>
+
+       
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>
+                Step 1: Import ABC and abstractmethod from the abc module
+            </b>
+
+     
+
+        </p>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Create abstract class</b>
+
+        </p>
+
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+                Create an abstract class <b>Ticket</b> that inherits from <b>ABC</b>.
+            </li>
+            <li>
+                Inside it, define an abstract method <b>book_ticket(passenger_name, destination)</b>. Use <b>@abstractmethod</b> above <b>book_ticket(passenger_name, destination)</b>. Add pass inside this method.
+            </li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 3: Creating TrainTicket child class</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>
+               Create a class <b>TrainTicket</b> that inherits from <b>Ticket</b>.
+            </li>
+            <li>
+                Create <b>book_ticket(self, passenger_name, destination)</b> method. Inside it print:
+<br>"Train ticket booked for &lt;passenger_name&gt; to &lt;destination&gt;".
+
+            </li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 4: Creating BusTicket child class</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+           <li>Create a class <b>BusTicket</b> that inherits from <b>Ticket</b>.</li>
+           <li>Create <b>book_ticket(self, passenger_name, destination)</b> method. Inside it print:
+<br>"Bus ticket booked for &lt;passenger_name&gt; to &lt;destination&gt;".</li>
+        </ul>
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 5: Creating FlightTicket child class</b>
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Create a class <b>FlightTicket</b> that inherits from <b>Ticket</b>.</li>
+            <li>Create <b>book_ticket(self, passenger_name, destination)</b> method. Inside it print:
+<br>"Flight ticket booked for &lt;passenger_name&gt; to &lt;destination&gt;".</li>
+        </ul>
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 6: Create objects of each ticket class with sample passenger names and destinations.</b>
+        </p>
+      
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 7: Call the book_ticket() method on each object to see the booking details.</b>
+        </p>
+        
+
+
+
+       
+       
+    
+
+
+
+        <!-- <br><img style="width: 60%;" src="./images/Image_28.png" alt="" class=""> -->
+
+        <div style="display: flex; justify-content: center;margin-bottom: 2%; gap: 10%;">
+            <a href="https://colab.research.google.com/drive/1rxaDpgPJgOKIr5GDaljM6bkzqLGZ53o0?usp=sharing" target="_blank" class="button" style="font-size: 1.4rem;">👉 Let's Start Coding</a>
+            <!-- <a href="https://github.com/WayToSucceed-Coding/Class-40-Project-Template.git" target="_blank"
+                class="button">👉 CLICK TO GET IMAGES</a> -->
+        </div>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+
+        <!-- Hidden Images -->
+
+        <img style="width: 40%;" src="1.png" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
